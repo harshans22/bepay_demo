@@ -27,7 +27,7 @@ class ActionTabBar extends StatelessWidget {
               margin: const EdgeInsets.symmetric(horizontal: 4),
               padding: const EdgeInsets.symmetric(vertical: 12),
               decoration: BoxDecoration(
-                color: selected ? Colors.black : Colors.white,
+                color: selected ? Colors.black : Color(0xFFC0C0C0).withOpacity(0.15),
                 borderRadius: BorderRadius.circular(18),
               ),
               child: Column(

@@ -1,5 +1,5 @@
-import 'package:demo_application/presentation/nav_bar_screen.dart';
-import 'package:demo_application/presentation/wallets_page.dart';
+import 'package:demo_application/features/wallets/presentation/nav_bar_screen.dart';
+import 'package:demo_application/features/wallets/presentation/wallets_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,7 +13,11 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
+      theme: ThemeData(
+    fontFamily: 'Montserrat',
+  ),
       // theme: ThemeData(
       //   // This is the theme of your application.
       //   //
